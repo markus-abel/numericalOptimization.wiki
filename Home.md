@@ -21,7 +21,7 @@ The following refers to command-line editing. If wanted, tools can be used.
 ``` sudo apt-get install -y miniconda3 ```
  * Checkout this repo
 
-``` clone https://github.com/markus-abel/numericalOptimization.wiki.git ```
+``` clone https://github.com/markus-abel/numericalOptimization.git ```
  * search the _devtools_ directory and execute 
 
 ```conda create python=3.5 --name numopt --yes  --file requirements.txt   ```
