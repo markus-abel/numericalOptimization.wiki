@@ -31,6 +31,7 @@ This will create an environment named numopt. Now, read about python environment
 or [this link](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 
 ## projects and course content
+ * to be published soon
 
 
 
