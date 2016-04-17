@@ -1,0 +1,17 @@
+# Welcome to the Numerical Optimization wiki!
+
+The idea of this project is teaching about analytical and numerical optimization. 
+It documents the progress and subprojects within the course analytical and numerical optimization 
+at Potsdam University, summer term 2016. The language of this repo is English, if this is a problem, please complain!
+In the following, a (still random) collection of issues follwos which should be structured and extended during summer term. The main course activity will be at the end-of term, where we will have an intense 3 day block of calculating and programming. 
+
+The lecturers idea is to first give an introduction about analytical methods (basically Lagrange formalism), followed quickly by concrete problems to be solved jointly by use of computers. The language chosen for the course is Python, however, C++ or other programming skills might be integrated when dedicated tasks are carefully prepared.
+
+## weblinks and literature on numerical optimization
+
+## prerequisites for programming
+
+## projects and course content
+
+
+
