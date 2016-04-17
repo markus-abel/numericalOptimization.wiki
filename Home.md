@@ -8,6 +8,8 @@ In the following, a (still random) collection of issues follwos which should be 
 The lecturers idea is to first give an introduction about analytical methods (basically Lagrange formalism), followed quickly by concrete problems to be solved jointly by use of computers. The language chosen for the course is Python, however, C++ or other programming skills might be integrated when dedicated tasks are carefully prepared.
 
 ## weblinks and literature on numerical optimization
+ * [Collection of Python Numerical and Scientific Libs ](https://wiki.python.org/moin/NumericAndScientific)
+ * 
 
 ## prerequisites for programming
 
