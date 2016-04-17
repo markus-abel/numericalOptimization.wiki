@@ -9,6 +9,8 @@ The lecturers idea is to first give an introduction about analytical methods (ba
 
 ## weblinks and literature on numerical optimization
  * [Collection of Python Numerical and Scientific Libs ](https://wiki.python.org/moin/NumericAndScientific)
+ * [Wikipedia Collection](https://en.wikipedia.org/wiki/List_of_algorithms#Optimization_algorithms)
+ * [Nocedahl and Wright](http://home.agh.edu.pl/~pba/pdfdoc/Numerical_Optimization.pdf). I am not so sure if this link is legal, please double-check
  * 
 
 ## prerequisites for programming
