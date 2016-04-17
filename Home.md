@@ -13,10 +13,17 @@ The lecturers idea is to first give an introduction about analytical methods (ba
  * [Nocedahl and Wright](http://home.agh.edu.pl/~pba/pdfdoc/Numerical_Optimization.pdf). I am not so sure if this link is legal, please double-check
  
 ## prerequisites for programming
+
+The following refers to command-line editing. If wanted, tools can be used.
+
  * install miniconda. With unbuntu you can use 
+
 ``` sudo apt-get install -y miniconda3 ```
  * Checkout this repo
-``` clone    ```
+
+``` clone https://github.com/markus-abel/numericalOptimization.wiki.git ```
+ * execute 
+```conda create --name numopt --yes   ```
 
 ## projects and course content
 
