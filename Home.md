@@ -14,12 +14,9 @@ The lecturers idea is to first give an introduction about analytical methods (ba
  
 ## prerequisites for programming
  * install miniconda. With unbuntu you can use 
-
-<  sudo apt-get install -y miniconda3 >
-
-"  sudo apt-get install -y miniconda3 "
-***
-
+``` sudo apt-get install -y miniconda3 ```
+ * Checkout this repo
+``` clone    ```
 
 ## projects and course content
 
