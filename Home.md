@@ -22,8 +22,13 @@ The following refers to command-line editing. If wanted, tools can be used.
  * Checkout this repo
 
 ``` clone https://github.com/markus-abel/numericalOptimization.wiki.git ```
- * execute 
-```conda create --name numopt --yes   ```
+ * search the _devtools_ directory and execute 
+
+```conda create python=3.5 --name numopt --yes  --file requirements.txt   ```
+
+This will create an environment named numopt. Now, read about python environments at
+[this link](http://conda.pydata.org/docs/using/envs.html) 
+or [this link](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 
 ## projects and course content
 
