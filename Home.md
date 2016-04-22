@@ -11,6 +11,7 @@ The lecturers idea is to first give an introduction about analytical methods (ba
  * [Collection of Python Numerical and Scientific Libs ](https://wiki.python.org/moin/NumericAndScientific)
  * [Wikipedia Collection](https://en.wikipedia.org/wiki/List_of_algorithms#Optimization_algorithms)
  * [Nocedahl and Wright](http://home.agh.edu.pl/~pba/pdfdoc/Numerical_Optimization.pdf). I am not so sure if this link is legal, please double-check
+ * [Langtangen Primer on Scientific Programming with Python](http://hplgit.github.io/primer.html/doc/pub/half/book.pdf)
  
 ## prerequisites for programming
 
@@ -31,7 +32,11 @@ This will create an environment named numopt. Now, read about python environment
 or [this link](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 
 ## projects and course content
- * to be published soon
+ The content can be various. The Lecturer himself is interested in learning about 
+ * expectation-maximization, coding and decoding, this involves many biological problems like DNA decoding
+ * Maximum Entropy methods (Gradient search, hill-climber)
+ * Monte-Carlo methods in general
+ * optimization with constraints
 
 
 
