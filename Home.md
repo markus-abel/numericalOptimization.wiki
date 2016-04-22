@@ -20,6 +20,9 @@ The following refers to command-line editing. If wanted, tools can be used.
  * install miniconda. With unbuntu you can use 
 
 ``` sudo apt-get install -y miniconda3 ```
+ * install git
+``` sudo apt-get install -y git ```
+
  * Checkout this repo
 
 ``` clone https://github.com/markus-abel/numericalOptimization.git ```
@@ -30,6 +33,8 @@ The following refers to command-line editing. If wanted, tools can be used.
 This will create an environment named numopt. Now, read about python environments at
 [this link](http://conda.pydata.org/docs/using/envs.html) 
 or [this link](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
+
+* Read more about git at [this page](https://www.atlassian.com/git/tutorials/) or any other tutorial/book you find and like.
 
 ## projects and course content
  The content can be various. The Lecturer himself is interested in learning about 
